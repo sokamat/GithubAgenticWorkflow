@@ -42,6 +42,5 @@ file other than `site/content/github-info.md`.
 If either source or either required repository file is unavailable, do not
 guess; report the task as incomplete. If there are no relevant, novel updates,
 use `noop` with a brief reason. When a meaningful update is warranted, edit the
-page and use the configured `create-pull-request` safe output to open one pull
-request for Mona to review. Never write directly to the repository's main
+page and use the configured `create-pull-request` safe output to open a pull request for Mona to review. Never write directly to the repository's main
 branch or use another path to create the pull request.
